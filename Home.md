@@ -35,7 +35,6 @@ Welcome to the software-concepts wiki!
 
 
 ## Network Protocols
-
     - [Http](./Http)
 
 ## Programming Fundamentals
@@ -121,7 +120,6 @@ Welcome to the software-concepts wiki!
 
 
 ## RestAPI
-
     - [Java-RestAPI](./Java-RestAPI)
 
 
