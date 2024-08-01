@@ -61,7 +61,7 @@ Welcome to the software-concepts wiki!
     - [JVM and JRE](./JVM-and-JRE)
     - JDK Versions and Features
         - [Java 8 Features](./Java-8-Features)
-            - [Streams API (./Streams-API-and-Collections-Framework)
+            - [Streams API] (./Streams-API-and-Collections-Framework)
                 - [Collections Data Structures Types and Internal Working](./Data-Structures-Types-and-Internal-Working)
                     - [Create](./Create)
                     - [Process: Insert, Read, Delete](./Process-Insert-Read-Delete)
