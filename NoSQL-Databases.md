@@ -1,8 +1,39 @@
-Here's the updated GitHub wiki page on NoSQL Databases and the CAP theorem, including general details about NoSQL databases:
+Here's the updated GitHub wiki page with a table of contents:
 
 ---
 
-# NoSQL Databases: CAP Theorem and Overview
+# NoSQL Databases: CAP Theorem, Indexing, and Overview
+
+## Table of Contents
+
+1. [Introduction](#introduction)
+2. [NoSQL Databases Overview](#nosql-databases-overview)
+   - [What are NoSQL Databases?](#what-are-nosql-databases)
+   - [Types of NoSQL Databases](#types-of-nosql-databases)
+     - [Document Stores](#document-stores)
+     - [Key-Value Stores](#key-value-stores)
+     - [Column-Family Stores](#column-family-stores)
+     - [Graph Databases](#graph-databases)
+   - [Advantages of NoSQL Databases](#advantages-of-nosql-databases)
+   - [Disadvantages of NoSQL Databases](#disadvantages-of-nosql-databases)
+3. [CAP Theorem Explained](#cap-theorem-explained)
+   - [Consistency](#consistency)
+   - [Availability](#availability)
+   - [Partition Tolerance](#partition-tolerance)
+4. [CAP Theorem in Practice](#cap-theorem-in-practice)
+   - [Trade-offs](#trade-offs)
+   - [Examples of NoSQL Databases and Their CAP Properties](#examples-of-nosql-databases-and-their-cap-properties)
+5. [Indexing in NoSQL Databases](#indexing-in-nosql-databases)
+   - [Purpose of Indexing](#purpose-of-indexing)
+   - [Types of Indexes](#types-of-indexes)
+     - [Primary Indexes](#primary-indexes)
+     - [Secondary Indexes](#secondary-indexes)
+   - [Indexing Strategies](#indexing-strategies)
+     - [Compound Indexes](#compound-indexes)
+     - [Sparse Indexes](#sparse-indexes)
+     - [TTL Indexes](#ttl-indexes)
+6. [Conclusion](#conclusion)
+7. [Further Reading](#further-reading)
 
 ## Introduction
 
@@ -16,25 +47,29 @@ NoSQL databases are a category of database management systems designed to handle
 
 ### Types of NoSQL Databases
 
-1. **Document Stores:**
-   - **Description:** Store data as documents, typically in JSON or BSON format. Each document can contain a variety of data types and structures.
-   - **Examples:** MongoDB, Couchbase
-   - **Use Cases:** Content management systems, user profiles, catalog data
+#### Document Stores
 
-2. **Key-Value Stores:**
-   - **Description:** Store data as key-value pairs. The key is a unique identifier, and the value is the data associated with the key.
-   - **Examples:** Redis, DynamoDB
-   - **Use Cases:** Caching, session storage, real-time analytics
+- **Description:** Store data as documents, typically in JSON or BSON format. Each document can contain a variety of data types and structures.
+- **Examples:** MongoDB, Couchbase
+- **Use Cases:** Content management systems, user profiles, catalog data
 
-3. **Column-Family Stores:**
-   - **Description:** Store data in columns rather than rows, allowing for efficient storage and retrieval of sparse data.
-   - **Examples:** Cassandra, HBase
-   - **Use Cases:** Time-series data, recommendation engines, logging
+#### Key-Value Stores
 
-4. **Graph Databases:**
-   - **Description:** Store data as nodes and edges, representing entities and their relationships. Optimized for querying complex relationships.
-   - **Examples:** Neo4j, Amazon Neptune
-   - **Use Cases:** Social networks, fraud detection, network analysis
+- **Description:** Store data as key-value pairs. The key is a unique identifier, and the value is the data associated with the key.
+- **Examples:** Redis, DynamoDB
+- **Use Cases:** Caching, session storage, real-time analytics
+
+#### Column-Family Stores
+
+- **Description:** Store data in columns rather than rows, allowing for efficient storage and retrieval of sparse data.
+- **Examples:** Cassandra, HBase
+- **Use Cases:** Time-series data, recommendation engines, logging
+
+#### Graph Databases
+
+- **Description:** Store data as nodes and edges, representing entities and their relationships. Optimized for querying complex relationships.
+- **Examples:** Neo4j, Amazon Neptune
+- **Use Cases:** Social networks, fraud detection, network analysis
 
 ### Advantages of NoSQL Databases
 
@@ -51,7 +86,7 @@ NoSQL databases are a category of database management systems designed to handle
 
 ## CAP Theorem Explained
 
-### 1. Consistency
+### Consistency
 
 **Definition:** Consistency ensures that all nodes in a distributed system return the same, most recent write for any read request. When a write operation is performed, all subsequent reads should reflect that write.
 
@@ -63,7 +98,7 @@ NoSQL databases are a category of database management systems designed to handle
 **Example:**
 In a distributed database with strong consistency, if a user updates their profile information, any subsequent read request to any node in the system will return the updated profile information.
 
-### 2. Availability
+### Availability
 
 **Definition:** Availability ensures that every request (read or write) receives a response, regardless of whether it is successful or not. The system remains operational 100% of the time, even in the presence of node failures.
 
@@ -75,7 +110,7 @@ In a distributed database with strong consistency, if a user updates their profi
 **Example:**
 In a distributed database with high availability, even if some nodes are down, the system can still serve read and write requests, potentially returning slightly outdated data.
 
-### 3. Partition Tolerance
+### Partition Tolerance
 
 **Definition:** Partition Tolerance ensures that the system continues to operate despite network partitions that may separate nodes into disjoint subsets. The system can tolerate network failures that split communication between nodes.
 
@@ -111,11 +146,48 @@ The CAP theorem implies that in the presence of a network partition, a distribut
 | HBase      | CP             | Prioritizes consistency and partition tolerance, strong consistency. |
 | Redis (Cluster Mode) | CP             | Prioritizes consistency and partition tolerance, strong consistency. |
 
+## Indexing in NoSQL Databases
+
+### Purpose of Indexing
+
+Indexing in NoSQL databases is used to improve the speed of data retrieval operations. An index is a data structure that allows the database to quickly locate records without having to scan the entire dataset.
+
+### Types of Indexes
+
+#### Primary Indexes
+
+- **Description:** Created on the primary key of a document. Every document in the collection is indexed by the primary key.
+- **Use Cases:** Fast lookups based on the primary key.
+
+#### Secondary Indexes
+
+- **Description:** Created on fields other than the primary key. These indexes allow queries based on non-primary key attributes.
+- **Use Cases:** Queries that filter or sort by fields other than the primary key.
+
+### Indexing Strategies
+
+#### Compound Indexes
+
+- **Description:** Indexes that cover multiple fields in a document.
+- **Use Cases:** Queries that filter or sort by multiple fields.
+
+#### Sparse Indexes
+
+- **Description:** Indexes that include only documents that contain the indexed field.
+- **Use Cases:** Fields that are not present in all documents.
+
+#### TTL Indexes
+
+- **Description:** Time-to-live indexes automatically remove documents after a specified period.
+- **Use Cases:** Session data, cache entries, and other temporary data.
+
 ## Conclusion
 
 The CAP theorem provides a foundational understanding of the trade-offs involved in designing distributed data systems. By carefully considering the requirements of your application, such as the need for consistency, availability, and fault tolerance, you can choose the appropriate NoSQL database that aligns with your specific use cases.
 
-NoSQL databases offer a variety of models and trade-offs that can be leveraged to build highly scalable and performant applications. Understanding the characteristics and limitations of each type is essential for making informed decisions.
+No
+
+SQL databases offer a variety of models and trade-offs that can be leveraged to build highly scalable and performant applications. Understanding the characteristics and limitations of each type is essential for making informed decisions. Proper indexing strategies can further enhance performance, making data retrieval operations more efficient.
 
 ## Further Reading
 
@@ -124,6 +196,8 @@ NoSQL databases offer a variety of models and trade-offs that can be leveraged t
 - [The CAP FAQ](https://example.com)
 - [NoSQL Databases Explained](https://example.com)
 - [Comparing NoSQL Database Types](https://example.com)
+- [MongoDB Indexing Strategies](https://example.com)
+- [Cassandra Indexing Explained](https://example.com)
 
 ---
 
