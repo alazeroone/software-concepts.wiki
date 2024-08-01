@@ -72,6 +72,7 @@ Welcome to the software-concepts wiki!
         - [Comparator, Comparable](./Comparator-Comparable)
         - [Lambda Expressions](./Lambda-Expressions)
         - [Functional API](./Functional-API)
+        - [Compare For, Foreach, Streams](./Compare-For-Foreach-Streams)
         - [Threading](./Threading)
             - [ThreadPool](./ThreadPool)
             - [Completable Future](./Completable-Future)
