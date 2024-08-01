@@ -7,10 +7,7 @@ Welcome to the software-concepts wiki!
 1. [SOLID Principles](./SOLID-Principles)
 2. [Architectural Styles](./Architectural-Styles)
 3. [Architecture Design Patterns](./Architecture-Design-Patterns)
-4. Programming Design Patterns
-    - [Creational](./Creational-Design-Patterns)
-    - [Structural](./Structural-Design-Patterns)
-    - [Behavioral](./Behavioral-Design-Patterns)
+4. [Programming Design Patterns](./Programming-Design-Patterns)
 5. Software Development Life Cycle (SDLC)
     - [Requirements Gathering](./Requirements-Gathering)
     - [Design](./Design)
