@@ -19,6 +19,7 @@
 ### Example Code Snippets
 
 #### HashMap
+
 ```java
 HashMap<String, String> map = new HashMap<>();
 map.put("key1", "value1");
