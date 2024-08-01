@@ -7,7 +7,7 @@ Welcome to the software-concepts wiki!
 1. [SOLID Principles](./SOLID-Principles)
 2. [Architectural Styles](./Architectural-Styles)
 3. [Architecture Design Patterns](./Architecture-Design-Patterns)
-4. [Programming Design Patterns](./Programming-Design-Patterns)
+4. Programming Design Patterns
     - [Creational](./Programming-Design-Patterns/Creational)
     - [Structural](./Programming-Design-Patterns/Structural)
     - [Behavioral](./Programming-Design-Patterns/Behavioral)
