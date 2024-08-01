@@ -122,7 +122,8 @@ Welcome to the software-concepts wiki!
 
 
 ## RestAPI
-    - [Java-RestAPI](./Java-RestAPI)
+
+1. [Java-RestAPI](./Java-RestAPI)
 
 
 ## Software Testing - Frameworks, Best Practices
