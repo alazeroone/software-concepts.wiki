@@ -106,6 +106,13 @@ Welcome to the software-concepts wiki!
 3. Database Design
     - [Schema Design](./Schema-Design)
     - [Data Modeling](./Data-Modeling)
+4. Java Persistence
+    - [Hibernate](./Hibernate)
+    - [JPA](./JPA)
+    - [JDBC](./JDBC)
+    - [TransactionManagementInSpring](./TransactionManagementInSpring)
+
+
 
 ## Software Testing - Frameworks, Best Practices
 
