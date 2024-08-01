@@ -1,4 +1,4 @@
-### [Programming Design Patterns: Creational](./Software-Engineering/Programming-Design-Patterns/Creational)
+### [Creational](./Software-Engineering/Programming-Design-Patterns/Creational)
 
 Creational design patterns deal with object creation mechanisms, trying to create objects in a manner suitable for the situation. These patterns abstract the instantiation process, making the system independent of how its objects are created, composed, and represented.
 
