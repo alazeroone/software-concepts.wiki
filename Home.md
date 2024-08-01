@@ -111,8 +111,7 @@ Welcome to the software-concepts wiki!
     - [JPA](./JPA)
     - [JDBC](./JDBC)
     - [TransactionManagementInSpring](./TransactionManagementInSpring)
-
-
+    - [HikariCP](./HikariCP)
 
 ## Software Testing - Frameworks, Best Practices
 
