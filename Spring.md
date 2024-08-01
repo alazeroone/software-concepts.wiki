@@ -265,4 +265,4 @@ The Spring Framework's core concepts, including Dependency Injection, Inversion 
 
 ---
 
-For more detailed information, you can refer to the [official Spring documentation](https://spring.io/projects/spring-framework).
+For more detailed information, you can refer to the [official Spring documentation](https://docs.spring.io/spring-framework/reference/overview.html).
