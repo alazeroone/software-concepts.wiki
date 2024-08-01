@@ -1,4 +1,4 @@
-### [Programming Design Patterns: Structural](./Software-Engineering/Programming-Design-Patterns/Structural)
+### [Structural](./Software-Engineering/Programming-Design-Patterns/Structural)
 
 Structural design patterns simplify the design by identifying a simple way to realize relationships between entities. These patterns focus on how classes and objects can be combined to form larger structures.
 
