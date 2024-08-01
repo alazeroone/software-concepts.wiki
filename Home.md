@@ -59,7 +59,7 @@ Welcome to the software-concepts wiki!
 
 1. Java
     - [JVM and JRE](./JVM-and-JRE)
-    - Garbage Collections(./Garbage-Collection)
+    - [Garbage Collections](./Garbage-Collection)
     - [Java 8 Features](./Java-8-Features)
         - [Streams API](./Streams-API)
         - [Collections Data Structures Types and Internal Working](./Data-Structures-Types-and-Internal-Working)
