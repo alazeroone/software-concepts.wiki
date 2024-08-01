@@ -93,7 +93,8 @@ Welcome to the software-concepts wiki!
 
 1. Database Management Systems (DBMS)
     - [Relational Databases - ACID](./Relational-Databases-ACID)
-    - [NoSQL Databases - CAP](./NoSQL-Databases-CAP)
+    - [NoSQL Databases](./NoSQL-Databases-CAP)
+    - [Database caching](./Database-Caching)
     - Distributed Database Commit
         - [2PC](./2PC)
         - [3PC](./3PC)
