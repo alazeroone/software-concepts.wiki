@@ -123,8 +123,6 @@ Welcome to the software-concepts wiki!
     - [Java-RestAPI](./Java-RestAPI)
 
 
-
-
 ## Software Testing - Frameworks, Best Practices
 
 1. [Unit Testing - JUnit, Mockito](./Unit-Testing)
