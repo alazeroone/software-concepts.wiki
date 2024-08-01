@@ -33,6 +33,11 @@ Welcome to the software-concepts wiki!
     - [File System Types](./File-System-Types)
     - [File System Operations](./File-System-Operations)
 
+
+## Network Protocols
+
+    - [Http](./Http)
+
 ## Programming Fundamentals
 
 1. Data Structures
@@ -113,6 +118,14 @@ Welcome to the software-concepts wiki!
     - [JDBC](./JDBC)
     - [TransactionManagementInSpring](./TransactionManagementInSpring)
     - [HikariCP](./HikariCP)
+
+
+## RestAPI
+
+    - [Java-RestAPI](./Java-RestAPI)
+
+
+
 
 ## Software Testing - Frameworks, Best Practices
 
