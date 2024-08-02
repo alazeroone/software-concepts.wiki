@@ -64,6 +64,7 @@
 
 #### Java
 1. [JVM and JRE](./JVM-and-JRE)
+    - [ClassLoading](./ClassLoading)
 2. [Garbage Collection](./Garbage-Collection)
 3. [Java 8 Features](./Java-8-Features)
     - [Streams API](./Streams-API)
