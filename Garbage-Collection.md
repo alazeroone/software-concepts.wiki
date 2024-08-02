@@ -1,8 +1,24 @@
+### Overview of Garbage Collection in Java
 
-## Overview of Garbage Collection
+#### Table of Contents
+1. [Overview](#overview)
+2. [Generational Garbage Collection](#generational-garbage-collection)
+3. [Types of Garbage Collectors](#types-of-garbage-collectors)
+4. [Garbage Collection Process](#garbage-collection-process)
+5. [Garbage Collection Phases](#garbage-collection-phases)
+6. [Configuring Garbage Collection](#configuring-garbage-collection)
+7. [Manual Garbage Collection](#manual-garbage-collection)
+8. [Best Practices](#best-practices)
+9. [Monitoring and Tuning](#monitoring-and-tuning)
+10. [Resources](#resources)
+
+---
+
+### Overview
+Garbage collection (GC) in Java is the process of automatically reclaiming memory by identifying and disposing of objects that are no longer in use. This helps prevent memory leaks and optimizes memory usage.
 
 ### Generational Garbage Collection
-Java uses a generational approach to garbage collection, which divides the heap into different regions based on the age of objects:
+Java uses a generational approach to garbage collection, dividing the heap into different regions based on the age of objects:
 
 1. **Young Generation**:
     - Contains short-lived objects.
@@ -56,9 +72,9 @@ Java uses a generational approach to garbage collection, which divides the heap 
 2. **Sweeping**: Deletes unused objects and frees up memory.
 3. **Compacting**: Moves objects to eliminate fragmentation and ensure that memory is contiguous.
 
-## Configuring Garbage Collection
+### Configuring Garbage Collection
 
-### Command-Line Options
+#### Command-Line Options
 Garbage collection can be configured using JVM command-line options. Here are some commonly used options:
 
 1. **Selecting a Garbage Collector**:
@@ -98,33 +114,25 @@ java -Xms1g -Xmx4g -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -Xlog:gc*:file=gc.log M
 - Uses the G1 Garbage Collector with a maximum GC pause time target of 200 milliseconds.
 - Logs garbage collection events to `gc.log`.
 
-### Monitoring and Tuning
-- **JVisualVM**: A monitoring and performance analysis tool that comes with the JDK. It provides insights into heap usage, garbage collection activity, and more.
-- **Garbage Collection Logs**: Analyzing GC logs can help identify performance bottlenecks and fine-tune GC settings.
-- **Profiling Tools**: Tools like YourKit, JProfiler, and VisualVM can help profile memory usage and optimize the application.
-
-## Manual GC
+### Manual Garbage Collection
 In Java, you can manually suggest to the JVM that it perform garbage collection by calling the `System.gc()` method or `Runtime.getRuntime().gc()`. However, it is important to note that these calls do not guarantee that the garbage collector will actually be invoked immediately. The JVM is free to ignore these suggestions.
 
-### Methods to Trigger Garbage Collection
+#### Methods to Trigger Garbage Collection
 
 1. **Using `System.gc()`**
-   ```
-   java
+   ```java
    System.gc();
    ```
 
 2. **Using `Runtime.getRuntime().gc()`**
-   ```
-   java
+   ```java
    Runtime.getRuntime().gc();
    ```
 
-### Example Code
+#### Example Code
 Here’s an example demonstrating how to manually trigger garbage collection:
 
-```
-java
+```java
 public class GCDemo {
     public static void main(String[] args) {
         // Creating objects
@@ -151,24 +159,22 @@ class MyClass {
 }
 ```
 
-### Important Notes
-- **Non-deterministic Nature**: The calls to `System.gc()` and `Runtime.getRuntime().gc()` are suggestions to the JVM. The JVM's garbage collector may choose to ignore these requests.
-- **Performance Considerations**: Excessive use of `System.gc()` can lead to performance issues, as garbage collection can be a resource-intensive process.
-- **Finalize Method**: The `finalize` method is called by the garbage collector before an object is reclaimed. It’s generally not recommended to rely on `finalize` for cleanup, as it can lead to performance issues and unpredictable behavior.
-
 ### Best Practices
 - **Avoid Manual GC Calls**: It is generally best to let the JVM handle garbage collection automatically. The JVM's garbage collector is optimized for performance and can make better decisions about when to run GC.
 - **Resource Management**: Use try-with-resources or explicit resource management to handle resource cleanup, rather than relying on garbage collection.
 - **Profiling and Tuning**: Use profiling tools and garbage collection logs to monitor and tune your application's memory management, rather than manually invoking garbage collection.
 
-### Garbage Collection Logs
-To get more insight into the garbage collection behavior, you can enable GC logging. Here’s an example of how to run your Java application with GC logging enabled:
+### Monitoring and Tuning
+- **JVisualVM**: A monitoring and performance analysis tool that comes with the JDK. It provides insights into heap usage, garbage collection activity, and more.
+- **Garbage Collection Logs**: Analyzing GC logs can help identify performance bottlenecks and fine-tune GC settings.
+- **Profiling Tools**: Tools like YourKit, JProfiler, and VisualVM can help profile memory usage and optimize the application.
 
-```
-sh
-java -Xlog:gc* -jar YourApp.jar
-```
+### Resources
+- [Java Garbage Collection Tuning Guide](https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/)
+- [Java Performance: The Definitive Guide](https://www.amazon.com/Java-Performance-Definitive-Guide-Getting/dp/1449358454)
+- [Garbage Collection Handbook](https://www.amazon.com/Garbage-Collection-Handbook-Management-Algorithms/dp/1420082795)
+- [Java Performance Tuning](https://www.amazon.com/Java-Performance-Tuning-Jack-Shirazi/dp/0596000154)
 
-This will log garbage collection events to the console, which can help you understand when and why garbage collection occurs.
+---
 
-By following these practices and using the provided methods, you can better manage garbage collection in your Java applications while avoiding potential pitfalls associated with manual GC invocation. If you have further questions or need more detailed information, feel free to ask!
+This expert-level wiki page provides a comprehensive guide to garbage collection in Java, covering generational garbage collection, types of garbage collectors, the garbage collection process, configuration, manual garbage collection, best practices, and monitoring and tuning.
