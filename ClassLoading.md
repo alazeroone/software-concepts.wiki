@@ -1,5 +1,18 @@
+### Class Loader Subsystem in Java
 
-## Class Loader Subsystem in Java
+#### Table of Contents
+1. [Overview](#overview)
+2. [Class Loader Types](#class-loader-types)
+3. [Class Loading Process](#class-loading-process)
+4. [Flow Diagram](#flow-diagram)
+5. [Detailed Breakdown](#detailed-breakdown)
+6. [Class Loading Steps](#class-loading-steps)
+7. [Advanced Concepts](#advanced-concepts)
+8. [Best Practices](#best-practices)
+9. [Troubleshooting and Monitoring](#troubleshooting-and-monitoring)
+10. [Resources](#resources)
+
+---
 
 ### Overview
 The class loader subsystem in Java is responsible for loading classes, interfaces, and other resources dynamically at runtime. The JVM uses class loaders to find and load classes. The class loading mechanism follows a hierarchical delegation model, which ensures that classes are loaded in a consistent and efficient manner.
@@ -114,4 +127,27 @@ Below is a flow diagram illustrating the class loader subsystem process:
 3. **Initialization**:
     - Executes static initializers (`static {}` blocks) and initializes static fields with their explicit values.
 
-This detailed explanation and flow diagram provide a comprehensive understanding of how the class loader subsystem works in Java. If you have further questions or need more details, feel free to ask!
+### Advanced Concepts
+- **Custom Class Loaders**: Developers can create custom class loaders by extending `ClassLoader` to load classes in unique ways (e.g., from a network or encrypted files).
+- **Class Loader Hierarchy**: Follows the parent-delegation model to ensure that classes are loaded by the highest level class loader that can find them, preventing the same class from being loaded multiple times.
+- **Hot Swapping**: Techniques like Java agents and frameworks such as JRebel allow classes to be reloaded at runtime without restarting the JVM.
+
+### Best Practices
+- **Use Parent Delegation**: Always delegate to the parent class loader before attempting to load a class to avoid class conflicts.
+- **Monitor Class Loading**: Keep an eye on class loading logs and use tools to monitor the class loader hierarchy.
+- **Avoid Memory Leaks**: Ensure that custom class loaders are properly managed and garbage collected to prevent memory leaks.
+
+### Troubleshooting and Monitoring
+- **ClassNotFoundException**: Indicates that the class loader could not find the specified class. Check the classpath and ensure all required JARs and directories are included.
+- **NoClassDefFoundError**: Thrown when the JVM cannot find the definition of a class that was available at compile time. Verify dependencies and ensure all classes are present at runtime.
+- **Verbose Class Loading**: Enable verbose class loading (`-verbose:class`) to log detailed information about class loading, which helps in diagnosing issues.
+
+### Resources
+- [Java ClassLoader Documentation](https://docs.oracle.com/javase/8/docs/api/java/lang/ClassLoader.html)
+- [Inside the Java Virtual Machine](https://www.artima.com/insidejvm/ed2/book.html) by Bill Venners
+- [The Java Virtual Machine Specification](https://docs.oracle.com/javase/specs/jvms/se8/html/index.html)
+- [Effective Java](https://www.amazon.com/Effective-Java-Joshua-Bloch/dp/0134685997) by Joshua Bloch
+
+---
+
+This expert-level wiki page provides a comprehensive guide to the Java class loader subsystem, covering types of class loaders, the class loading process, advanced concepts, best practices, troubleshooting, and resources.
