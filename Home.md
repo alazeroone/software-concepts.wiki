@@ -138,6 +138,7 @@
 4. Java Persistence
     - [Hibernate](./Hibernate)
     - [JPA](./JPA)
+    - [JPA-Optimization](./JPA-OPTIMIZATION)
     - [JDBC](./JDBC)
     - [Transaction Management in Spring](./TransactionManagementInSpring)
     - [HikariCP](./HikariCP)
