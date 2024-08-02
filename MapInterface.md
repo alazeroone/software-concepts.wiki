@@ -16,53 +16,6 @@
 
 ---
 
-### Example Code Snippets
-
-#### HashMap
-
-```java
-HashMap<String, String> map = new HashMap<>();
-map.put("key1", "value1");
-String value = map.get("key1");
-```
-
-#### ConcurrentHashMap
-```java
-ConcurrentHashMap<String, String> map = new ConcurrentHashMap<>();
-map.put("key1", "value1");
-String value = map.get("key1");
-```
-
-#### SynchronizedHashMap
-```java
-Map<String, String> map = Collections.synchronizedMap(new HashMap<>());
-map.put("key1", "value1");
-String value = map.get("key1");
-```
-
-#### LinkedHashMap
-```java
-LinkedHashMap<String, String> map = new LinkedHashMap<>();
-map.put("key1", "value1");
-String value = map.get("key1");
-```
-
-#### TreeMap
-```java
-TreeMap<String, String> map = new TreeMap<>();
-map.put("key1", "value1");
-String value = map.get("key1");
-```
-
-#### Hashtable
-```java
-Hashtable<String, String> map = new Hashtable<>();
-map.put("key1", "value1");
-String value = map.get("key1");
-```
-
----
-
 ## Understanding Java Maps: HashMap, ConcurrentHashMap, SynchronizedHashMap, LinkedHashMap, TreeMap, and Hashtable
 
 ### Overview
