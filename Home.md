@@ -1,8 +1,8 @@
-Welcome to the software-concepts wiki!
+# Welcome to the software-concepts wiki!
 
-# Index Page for GitHub Wiki
+## Table of Contents
 
-## Software Engineering
+### Software Engineering
 
 1. [SOLID Principles](./SOLID-Principles)
 2. [Architectural Styles](./Architectural-Styles)
@@ -21,7 +21,7 @@ Welcome to the software-concepts wiki!
     - [Scrum](./Scrum)
     - [Kanban](./Kanban)
 
-## Operating Systems
+### Operating Systems
 
 1. Process Management
     - [Process Creation](./Process-Creation)
@@ -33,13 +33,12 @@ Welcome to the software-concepts wiki!
     - [File System Types](./File-System-Types)
     - [File System Operations](./File-System-Operations)
 
-
-## Network Protocols
+### Network Protocols
 
 1. TCP
     - [Http](./Http)
 
-## Programming Fundamentals
+### Programming Fundamentals
 
 1. Data Structures
     - [Arrays](./Arrays)
@@ -61,52 +60,74 @@ Welcome to the software-concepts wiki!
     - [Polymorphism](./Polymorphism)
     - [Encapsulation](./Encapsulation)
 
-## Programming Languages
+### Programming Languages
 
-1. Java
-    - [JVM and JRE](./JVM-and-JRE)
-    - [Garbage Collections](./Garbage-Collection)
-    - [Java 8 Features](./Java-8-Features)
-        - [Streams API](./Streams-API)
-        - [Collections Data Structures Types and Internal Working](./Data-Structures-Types-and-Internal-Working)
-            - [ListInterface](./ListInterface)
-            - [SetInterface](./SetInterface)
-            - [QueueInterface](./QueueInterface)
-            - [DequeueInterface](./DequeueInterface)
-            - [MapInterface](./MapInterface)
-            - [SortedMapInterface](./SortedMapInterface)
-        - [Comparator, Comparable](./Comparator-Comparable)
-        - [Lambda Expressions](./Lambda-Expressions)
-        - [Functional API](./Functional-API)
-        - [Compare For, Foreach, Streams](./Compare-For-Foreach-Streams)
-        - [Threading](./Threading)
-            - [ThreadPool](./ThreadPool)
-            - [Completable Future](./Completable-Future)
-            - [Locks](./Locks)
-            - [Concurrency](./Concurrency)
-    - [Java 11 Features](./Java-11-Features)
-    - [Java 17 Features](./Java-17-Features)
-    - [Java 21 Features](./Java-21-Features)
-    - Frameworks
-        - [Spring](./Spring)
-        - [Spring Boot](./Spring-Boot)
-        - [Spring Cloud](./Spring-Cloud)
-        - [Micrometer](./Micrometer)
-        - [Spring Data](./Spring-Data)
-2. Python
+#### Java
+1. [JVM and JRE](./JVM-and-JRE)
+2. [Garbage Collection](./Garbage-Collection)
+3. [Java 8 Features](./Java-8-Features)
+    - [Streams API](./Streams-API)
+    - [Collections Data Structures Types and Internal Working](./Data-Structures-Types-and-Internal-Working)
+        - [ListInterface](./ListInterface)
+        - [SetInterface](./SetInterface)
+        - [QueueInterface](./QueueInterface)
+        - [DequeInterface](./DequeInterface)
+        - [MapInterface](./MapInterface)
+        - [SortedMapInterface](./SortedMapInterface)
+    - [Comparator, Comparable](./Comparator-Comparable)
+    - [Lambda Expressions](./Lambda-Expressions)
+    - [Functional API](./Functional-API)
+    - [Compare For, Foreach, Streams](./Compare-For-Foreach-Streams)
+    - [Threading](./Threading)
+        - [ThreadPool](./ThreadPool)
+        - [Completable Future](./Completable-Future)
+        - [Locks](./Locks)
+        - [Concurrency](./Concurrency)
+4. [Java 11 Features](./Java-11-Features)
+5. [Java 17 Features](./Java-17-Features)
+6. [Java 21 Features](./Java-21-Features)
+7. Frameworks
+    - [Spring](./Spring)
+        - [Spring Core](./Spring-Core)
+        - [Spring MVC](./Spring-MVC)
+        - [Spring Security](./Spring-Security)
+    - [Spring Boot](./Spring-Boot)
+        - [Spring Boot Starters](./Spring-Boot-Starters)
+        - [Spring Boot Actuator](./Spring-Boot-Actuator)
+    - [Spring Cloud](./Spring-Cloud)
+        - [Spring Cloud Config](./Spring-Cloud-Config)
+        - [Spring Cloud Netflix](./Spring-Cloud-Netflix)
+    - [Micrometer](./Micrometer)
+    - [Spring Data](./Spring-Data)
 
-## Databases
+#### Python
+1. [Basics](./Python-Basics)
+2. [Advanced Topics](./Python-Advanced)
+    - [Decorators](./Python-Decorators)
+    - [Generators](./Python-Generators)
+    - [Context Managers](./Python-Context-Managers)
+3. [Libraries and Frameworks](./Python-Libraries-Frameworks)
+    - [Django](./Django)
+    - [Flask](./Flask)
+    - [Pandas](./Pandas)
+    - [NumPy](./NumPy)
+    - [SciPy](./SciPy)
+
+### Databases
 
 1. Database Management Systems (DBMS)
     - [Relational Databases - ACID](./Relational-Databases-ACID)
     - [NoSQL Databases](./NoSQL-Databases-CAP)
-    - [Database caching](./Database-Caching)
+    - [Database Caching](./Database-Caching)
     - Distributed Database Commit
         - [2PC](./2PC)
         - [3PC](./3PC)
         - [SAGA - Choreography, Orchestration](./SAGA-Choreography-Orchestration)
 2. SQL
     - [Queries](./SQL-Queries)
+        - [DDL](./DDL)
+        - [DML](./DML)
+        - [Access Control](./Access-Control)
     - [Performance Tuning Techniques](./Performance-Tuning-Techniques)
     - [Indexing](./Indexing)
     - [Normalization](./Normalization)
@@ -117,16 +138,14 @@ Welcome to the software-concepts wiki!
     - [Hibernate](./Hibernate)
     - [JPA](./JPA)
     - [JDBC](./JDBC)
-    - [TransactionManagementInSpring](./TransactionManagementInSpring)
+    - [Transaction Management in Spring](./TransactionManagementInSpring)
     - [HikariCP](./HikariCP)
 
-
-## RestAPI
+### RestAPI
 
 1. [Java-RestAPI](./Java-RestAPI)
 
-
-## Software Testing - Frameworks, Best Practices
+### Software Testing - Frameworks, Best Practices
 
 1. [Unit Testing - JUnit, Mockito](./Unit-Testing)
 2. [Functional Testing](./Functional-Testing)
@@ -136,7 +155,7 @@ Welcome to the software-concepts wiki!
 6. [Stress Testing](./Stress-Testing)
 7. [Load Testing](./Load-Testing)
 
-## Software Quality Check
+### Software Quality Check
 
 1. Code Quality Tools
     - [SonarQube](./SonarQube)
@@ -144,7 +163,7 @@ Welcome to the software-concepts wiki!
     - [PyLint](./PyLint)
 2. Security Vulnerabilities Tools
 
-## Software Build Tools
+### Software Build Tools
 
 1. Code Version Control
     - [Git](./Git)
@@ -163,8 +182,30 @@ Welcome to the software-concepts wiki!
     - [JFrog Artifactory](./JFrog-Artifactory)
     - [Nexus](./Nexus)
 
-## Observability and Telemetry
+### Observability and Telemetry
 
-## Deployment
+1. [Monitoring](./Monitoring)
+2. [Logging](./Logging)
+3. [Tracing](./Tracing)
+4. [Alerting](./Alerting)
+
+### Deployment
+
+1. [Deployment Strategies](./Deployment-Strategies)
+    - [Blue-Green Deployment](./Blue-Green-Deployment)
+    - [Canary Deployment](./Canary-Deployment)
+    - [Rolling Deployment](./Rolling-Deployment)
+2. [Infrastructure as Code (IaC)](./Infrastructure-as-Code)
+    - [Terraform](./Terraform)
+    - [Ansible](./Ansible)
+    - [Pulumi](./Pulumi)
+3. [Containerization](./Containerization)
+    - [Docker](./Docker)
+    - [Kubernetes](./Kubernetes)
+4. [Continuous Integration/Continuous Deployment (CI/CD)](./CI-CD)
+    - [Jenkins](./Jenkins)
+    - [GitLab CI](./GitLab-CI)
+    - [GitHub Actions](./GitHub-Actions)
+    - [Azure Pipelines](./Azure-Pipelines)
 
 ---
