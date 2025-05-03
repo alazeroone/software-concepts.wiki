@@ -142,6 +142,15 @@ try (Connection connection = JDBCConfig.getConnection();
 }
 ```
 
+
+| Feature               | Statement         | PreparedStatement   | CallableStatement        |
+|-----------------------|-------------------|----------------------|---------------------------|
+| SQL Injection Safe    | ❌                | ✅                   | ✅                        |
+| Supports Parameters   | ❌                | ✅                   | ✅                        |
+| Caching / Reuse       | ❌                | ✅                   | ✅ (depends on DB)        |
+| DB Stored Procedures  | ❌                | ❌                   | ✅                        |
+| Usage Simplicity      | ✅ (most basic)   | Medium               | Complex (but powerful)    |
+
 ### Transaction Management
 Transactions ensure data integrity and consistency. JDBC supports both auto-commit mode and manual transaction management.
 
