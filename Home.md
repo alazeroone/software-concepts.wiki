@@ -142,6 +142,7 @@
     - [JDBC](./JDBC)
     - [Transaction Management in Spring](./TransactionManagementInSpring)
     - [HikariCP](./HikariCP)
+    - [Spring Data - Common Edge Cases ](./Spring-Data:-Common-Edge-Case-Handling)
 
 ### RestAPI
 
