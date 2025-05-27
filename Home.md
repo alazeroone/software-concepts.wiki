@@ -60,6 +60,10 @@
     - [Polymorphism](./Polymorphism)
     - [Encapsulation](./Encapsulation)
 
+### Security
+- [JWT](./JWT-(JSON-Web-Tokens))
+
+
 ### Programming Languages
 
 #### Java
