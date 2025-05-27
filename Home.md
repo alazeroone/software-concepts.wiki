@@ -62,6 +62,7 @@
 
 ### Security
 - [JWT](./JWT-(JSON-Web-Tokens))
+- [OAuth-2.0](./OAuth-2.0)
 
 
 ### Programming Languages
