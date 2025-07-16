@@ -2,6 +2,27 @@
 
 The introduction of the Functional API in Java 8 has revolutionized how developers can work with data and collections. This API includes features like lambda expressions, method references, and functional interfaces, which facilitate a more functional programming style within Java.
 
+
+Before Java 8, if we wanted to pass behavior—say, to sort a list or run a task—we had to use anonymous inner classes.
+ But that came with problems:
+* Too much boilerplate code, making it hard to read.
+* Every inner class generated its own .class file, increasing memory footprint.
+* And at runtime, these were slower and put more pressure on the garbage collector.
+* Java 8 introduced Functional Interfaces to solve this. A functional interface has exactly one abstract method, which makes it compatible with lambda expressions.
+###  This gave us:
+* Cleaner syntax – just write the behavior directly.
+* Better performance – no extra class files; the JVM uses invokedynamic.
+* Memory efficiency – lambda instances can be reused.
+* GC-friendly code – stateless, no heavy object allocations.
+* For example, instead of writing a 10-line anonymous class for a comparator, now we can do it in one line with a lambda.
+* We also have an annotation: @FunctionalInterface, which ensures the interface follows the single abstract method rule—great for compile-time safety.
+### Best practices:
+* Keep lambdas short and stateless.
+* Use @FunctionalInterface to avoid misuse.
+* Avoid functional interfaces if you need multiple abstract methods—that’s a code smell.
+* Bottom line:
+*  Functional Interfaces help us write less code, with better performance and cleaner design. They are core to Java’s move toward functional programming.
+
 #### Table of Contents
 1. [Introduction](#introduction)
 2. [Key Functional Interfaces](#key-functional-interfaces)
